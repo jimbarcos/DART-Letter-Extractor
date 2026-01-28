@@ -1,0 +1,9 @@
+2026/01/27-23:37:34.724 2530 Reusing MANIFEST D:\Jim 4-5\j&j\DART - Copy\pw_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/01/27-23:37:34.728 2530 Recovering log #959
+2026/01/27-23:37:34.729 2530 Reusing old log D:\Jim 4-5\j&j\DART - Copy\pw_profile\Default\Local Storage\leveldb/000959.log 
+2026/01/27-23:38:06.541 2fd4 Current memtable full; waiting...
+2026/01/27-23:38:06.543 2530 Level-0 table #963: started
+2026/01/27-23:38:06.588 2530 Level-0 table #963: 143808 bytes OK
+2026/01/27-23:38:06.590 2530 Delete type=0 #959
+2026/01/27-23:38:06.597 2530 Level-0 table #965: started
+2026/01/27-23:38:06.614 2530 Level-0 table #965: 101061 bytes OK

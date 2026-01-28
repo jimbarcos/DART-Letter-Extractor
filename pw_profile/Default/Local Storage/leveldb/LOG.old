@@ -1,0 +1,22 @@
+2026/01/27-23:37:16.121 7ae0 Reusing MANIFEST D:\Jim 4-5\j&j\DART - Copy\pw_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/01/27-23:37:16.124 7ae0 Recovering log #952
+2026/01/27-23:37:16.126 7ae0 Level-0 table #955: started
+2026/01/27-23:37:16.212 7ae0 Level-0 table #955: 142469 bytes OK
+2026/01/27-23:37:16.212 7ae0 Recovering log #954
+2026/01/27-23:37:16.213 7ae0 Reusing old log D:\Jim 4-5\j&j\DART - Copy\pw_profile\Default\Local Storage\leveldb/000954.log 
+2026/01/27-23:37:16.214 7ae0 Delete type=0 #952
+2026/01/27-23:37:16.214 74d4 Compacting 4@0 + 1@1 files
+2026/01/27-23:37:16.227 74d4 Generated table #956@0: 390 keys, 815564 bytes
+2026/01/27-23:37:16.227 74d4 Compacted 4@0 + 1@1 files => 815564 bytes
+2026/01/27-23:37:16.228 74d4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/27-23:37:16.229 74d4 Delete type=2 #947
+2026/01/27-23:37:16.229 74d4 Delete type=2 #949
+2026/01/27-23:37:16.229 74d4 Delete type=2 #951
+2026/01/27-23:37:16.229 74d4 Delete type=2 #953
+2026/01/27-23:37:16.229 74d4 Delete type=2 #955
+2026/01/27-23:37:29.275 74d4 Level-0 table #958: started
+2026/01/27-23:37:29.280 74d4 Level-0 table #958: 154720 bytes OK
+2026/01/27-23:37:29.281 74d4 Delete type=0 #954
+2026/01/27-23:37:32.772 74d4 Level-0 table #960: started
+2026/01/27-23:37:32.779 74d4 Level-0 table #960: 157072 bytes OK
+2026/01/27-23:37:32.781 74d4 Delete type=0 #957

@@ -1,0 +1,33 @@
+2026-01-23 16:00:53,641 | ERROR | FAILED: Page.goto: net::ERR_ABORTED at https://jnj.sharepoint.com/:w:/r/teams/ASPACContactCenterTeam/Shared%20Documents/Knowledge%20Cascade%20and%20Training%20(KCT)/Letter%20Generation/APAC%20Updated%20Letter%20Templates/ANZ/7513%20-%20JJVC/Employment%20Letters/EVFOCANZ%20-%20Standard%20with%20Comp%20and%20Allowances.docx
+Call log:
+  - navigating to "https://jnj.sharepoint.com/:w:/r/teams/ASPACContactCenterTeam/Shared%20Documents/Knowledge%20Cascade%20and%20Training%20(KCT)/Letter%20Generation/APAC%20Updated%20Letter%20Templates/ANZ/7513%20-%20JJVC/Employment%20Letters/EVFOCANZ%20-%20Standard%20with%20Comp%20and%20Allowances.docx", waiting until "domcontentloaded"
+
+2026-01-23 16:00:53,641 | ERROR | Traceback (most recent call last):
+  File "D:\Jim 4-5\j&j\DART\src\dart_letter_automation\ui\app.py", line 165, in worker
+    results = run_for_rows(page, cfg=cfg, signatory_map=signatory_map, log=log)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Jim 4-5\j&j\DART\src\dart_letter_automation\automation\runner.py", line 33, in run_for_rows
+    grid = open_excel(page, cfg.excel_url, sheet_name=cfg.sheet_name, log=log)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Jim 4-5\j&j\DART\src\dart_letter_automation\automation\excel_online.py", line 127, in open_excel
+    page.goto(excel_url, wait_until="domcontentloaded")
+  File "D:\Jim 4-5\j&j\DART\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 9018, in goto
+    self._sync(
+  File "D:\Jim 4-5\j&j\DART\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "D:\Jim 4-5\j&j\DART\.venv\Lib\site-packages\playwright\_impl\_page.py", line 551, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Jim 4-5\j&j\DART\.venv\Lib\site-packages\playwright\_impl\_frame.py", line 145, in goto
+    await self._channel.send("goto", locals_to_params(locals()))
+  File "D:\Jim 4-5\j&j\DART\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 61, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Jim 4-5\j&j\DART\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 528, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_ABORTED at https://jnj.sharepoint.com/:w:/r/teams/ASPACContactCenterTeam/Shared%20Documents/Knowledge%20Cascade%20and%20Training%20(KCT)/Letter%20Generation/APAC%20Updated%20Letter%20Templates/ANZ/7513%20-%20JJVC/Employment%20Letters/EVFOCANZ%20-%20Standard%20with%20Comp%20and%20Allowances.docx
+Call log:
+  - navigating to "https://jnj.sharepoint.com/:w:/r/teams/ASPACContactCenterTeam/Shared%20Documents/Knowledge%20Cascade%20and%20Training%20(KCT)/Letter%20Generation/APAC%20Updated%20Letter%20Templates/ANZ/7513%20-%20JJVC/Employment%20Letters/EVFOCANZ%20-%20Standard%20with%20Comp%20and%20Allowances.docx", waiting until "domcontentloaded"
+
+

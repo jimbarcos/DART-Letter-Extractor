@@ -1,0 +1,2 @@
+[console_scripts]
+dart-letter-automation = dart_letter_automation.ui.app:main

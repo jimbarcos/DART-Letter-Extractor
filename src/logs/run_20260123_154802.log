@@ -1,0 +1,36 @@
+2026-01-23 15:48:05,584 | INFO | [browser console] warning: Unrecognized feature: 'local-network-access'.
+2026-01-23 15:48:05,597 | INFO | Waiting for Excel Online to load (login if prompted)...
+2026-01-23 15:48:05,640 | INFO | [browser console] log: Session ID: FFBFEFA1-2011-B000-6EF5-8D6B53137A53
+2026-01-23 15:48:05,641 | INFO | [browser console] log: Time in UTC:  Fri, 23 Jan 2026 07:48:05 GMT
+2026-01-23 15:48:05,711 | INFO | Still waiting... url=https://jnj.sharepoint.com/:x:/r/teams/ProjectDART-LetterAutomation/_layouts/15/Doc.aspx?sourcedoc=%7B73168570-5EB1-43B7-A7DE-25BF09ABAF0F%7D&file=DART%20(Phase%202)%20Requirements%20Workbook.xlsx&action=default&mobileredirect=true&wdOrigin=TEAMS-WEB.null_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1768898906101&web=1
+2026-01-23 15:48:07,109 | INFO | [browser console] error: Listener added for a 'DOMNodeInserted' mutation event. Support for this event type has been removed, and this event will no longer be fired. See https://chromestatus.com/feature/5083947249172480 for more information.
+2026-01-23 15:48:08,309 | INFO | [browser console] error: Listener added for a 'DOMNodeInserted' mutation event. Support for this event type has been removed, and this event will no longer be fired. See https://chromestatus.com/feature/5083947249172480 for more information.
+2026-01-23 15:48:08,324 | INFO | [browser console] error: Listener added for a 'DOMNodeInserted' mutation event. Support for this event type has been removed, and this event will no longer be fired. See https://chromestatus.com/feature/5083947249172480 for more information.
+2026-01-23 15:48:08,328 | INFO | [browser console] warning: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2026-01-23 15:48:08,336 | INFO | Excel UI detected (Name box).
+2026-01-23 15:48:08,344 | INFO | WARNING: Could not find sheet tab 'Letter - BR'.
+2026-01-23 15:48:09,427 | INFO | Row 38: template='https://jnj.sharepoint.com/:x:/r/teams/ProjectDART-LetterAutomation/_layouts/15/Doc.aspx?sourcedoc=%7B73168570-5EB1-43B7-A7DE-25BF09ABAF0F%7D&file=DART%20(Phase%202)%20Requirements%20Workbook.xlsx&action=default&mobileredirect=true&wdOrigin=TEAMS-WEB.null_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1768898906101&web=1'
+2026-01-23 15:48:09,516 | INFO | [browser console] info: BSSO Telemetry: {"result":"Error","error":"NoExtension","type":"ChromeSsoTelemetry","data":{},"traces":["BrowserSSO Initialized","Creating ChromeBrowserCore provider","Sending message for method CreateProviderAsync","Received message for method CreateProviderAsync","Error: ChromeBrowserCore error NoExtension: Extension is not installed."]}
+2026-01-23 15:48:09,782 | INFO | [browser console] warning: Some icons were re-registered. Applications should only call registerIcons for any given icon once. Redefining what an icon is may have unintended consequences. Duplicates include: 
+Search_20, M365Excel_20, ExcelLogo_36x36x32, InsertCells_24, DeleteCells_24, UpgradeProductGlyphColorless_16, PeopleSharedIcon_16, AlertWarning_20, AllApps_16, GetAddinsCross_16 (+ 1925 more)
+2026-01-23 15:48:09,787 | INFO | [browser console] warning: Some icons were re-registered. Applications should only call registerIcons for any given icon once. Redefining what an icon is may have unintended consequences. Duplicates include: 
+HintBarEllipses_20, CancelGlyph_16, CommonControlChevronDown_8, CommonControlChevronDownGlyph_8, CommonControlChevronDownGlyph_12, CommonControlChevronUp_8, CommonControlChevronRight_12, CommonControlChevronRight_16, CommonControlChevronLeft_16, CommonControlCheckboxCheck_16 (+ 32 more)
+2026-01-23 15:48:09,949 | INFO | [browser console] warning: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2026-01-23 15:48:10,896 | INFO | [browser console] info: [Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: "script-src 'self' 'nonce-gB1KxfrcssHS/U9cFb/rEPyyO9fYIwqZLkyOfh2rOik=' 'strict-dynamic' 'wasm-unsafe-eval'". Either the 'unsafe-inline' keyword, a hash ('sha256-lAfcZn3J1lgX71ScQiRlk6nzw3PHewVc0k3kNZ68PSo='), or a nonce ('nonce-...') is required to enable inline execution.
+
+2026-01-23 15:48:10,911 | INFO | [browser console] info: [Report Only] Refused to execute inline script because it violates the following Content Security Policy directive: "script-src 'self' 'nonce-gB1KxfrcssHS/U9cFb/rEPyyO9fYIwqZLkyOfh2rOik=' 'strict-dynamic' 'wasm-unsafe-eval'". Either the 'unsafe-inline' keyword, a hash ('sha256-aKfPHFTXRuyfoxixjW2v6w2oYJDjI3bGCmsydA2l5N8='), or a nonce ('nonce-...') is required to enable inline execution.
+
+2026-01-23 15:48:10,918 | INFO | [browser console] info: [Report Only] Refused to execute inline event handler because it violates the following Content Security Policy directive: "script-src 'self' 'nonce-gB1KxfrcssHS/U9cFb/rEPyyO9fYIwqZLkyOfh2rOik=' 'strict-dynamic' 'wasm-unsafe-eval'". Either the 'unsafe-inline' keyword, a hash ('sha256-...'), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to event handlers, style attributes and javascript: navigations unless the 'unsafe-hashes' keyword is present.
+
+2026-01-23 15:48:10,936 | INFO | [browser console] log: traceTag 596452423 getValidatedOrigin: origin = 'https://excel.officeapps.live.com'; validated origin = 'https://excel.officeapps.live.com' 0 50
+2026-01-23 15:48:10,943 | INFO | [browser console] log: traceTag 596452423 getValidatedOrigin: origin = 'https://shared.officeapps.live.com'; validated origin = 'https://shared.officeapps.live.com' 0 50
+2026-01-23 15:48:12,777 | INFO | [browser console] warning: Some icons were re-registered. Applications should only call registerIcons for any given icon once. Redefining what an icon is may have unintended consequences. Duplicates include: 
+Filter_20, FormatPainter_20, EditGeneric_20, GlobalNavButton, ChevronDown, ChevronUp, Edit, Add, Cancel, More (+ 1794 more)
+2026-01-23 15:48:17,031 | INFO | [browser console] error: Failed to load resource: net::ERR_BLOCKED_BY_RESPONSE.NotSameOriginAfterDefaultedToSameOriginByCoep
+2026-01-23 15:48:18,779 | INFO | [browser console] warning: WARNING: OfficeBrowserFeedback is no longer supporting the host application setting the styles for the surveys. 
+			Please use the default styling.
+2026-01-23 15:48:19,881 | INFO | [browser console] log: ECS - Config fetch complete
+2026-01-23 15:48:21,533 | INFO | Row 38: download/parse failed: Page.wait_for_timeout: Target page, context or browser has been closed
+2026-01-23 15:48:21,547 | INFO | Row 38: dry-run, not writing back.
+2026-01-23 15:48:21,554 | INFO | Done. Processed 1 row(s).
+2026-01-23 15:48:21,557 | INFO | Browser is being kept open. Click 'Stop / Close Browser' to close it.

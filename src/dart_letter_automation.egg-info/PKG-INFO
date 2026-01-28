@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: dart-letter-automation
+Version: 0.1.0
+Summary: Excel Online + DOCX automation for DART letter templates
+Requires-Python: >=3.11
+Requires-Dist: playwright==1.50.0
+Requires-Dist: python-docx==1.1.2
+Requires-Dist: rapidfuzz==3.11.0

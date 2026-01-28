@@ -1,0 +1,13 @@
+2026-01-23 14:45:09,970 | INFO | [browser console] warning: Unrecognized feature: 'local-network-access'.
+2026-01-23 14:45:09,983 | INFO | Waiting for Excel Online to load (login if prompted)...
+2026-01-23 14:45:10,026 | INFO | [browser console] log: Session ID: 65BCEFA1-305D-B000-03F4-39329D2AD2D2
+2026-01-23 14:45:10,027 | INFO | [browser console] log: Time in UTC:  Fri, 23 Jan 2026 06:45:10 GMT
+2026-01-23 14:45:10,086 | INFO | Still waiting... url=https://jnj.sharepoint.com/:x:/r/teams/ProjectDART-LetterAutomation/_layouts/15/Doc.aspx?sourcedoc=%7B73168570-5EB1-43B7-A7DE-25BF09ABAF0F%7D&file=DART%20(Phase%202)%20Requirements%20Workbook.xlsx&action=default&mobileredirect=true&wdOrigin=TEAMS-WEB.null_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1768898906101&web=1
+2026-01-23 14:45:11,540 | INFO | [browser console] error: Listener added for a 'DOMNodeInserted' mutation event. Support for this event type has been removed, and this event will no longer be fired. See https://chromestatus.com/feature/5083947249172480 for more information.
+2026-01-23 14:45:12,669 | INFO | [browser console] error: Listener added for a 'DOMNodeInserted' mutation event. Support for this event type has been removed, and this event will no longer be fired. See https://chromestatus.com/feature/5083947249172480 for more information.
+2026-01-23 14:45:12,964 | INFO | Excel UI detected (Name box).
+2026-01-23 14:45:12,972 | INFO | [browser console] error: Listener added for a 'DOMNodeInserted' mutation event. Support for this event type has been removed, and this event will no longer be fired. See https://chromestatus.com/feature/5083947249172480 for more information.
+2026-01-23 14:45:12,999 | INFO | [browser console] warning: An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2026-01-23 14:45:13,740 | INFO | [browser console] info: BSSO Telemetry: {"result":"Error","error":"NoExtension","type":"ChromeSsoTelemetry","data":{},"traces":["BrowserSSO Initialized","Creating ChromeBrowserCore provider","Sending message for method CreateProviderAsync","Received message for method CreateProviderAsync","Error: ChromeBrowserCore error NoExtension: Extension is not installed."]}
+2026-01-23 14:45:13,889 | INFO | Row 38: empty template (E); skipping (empty streak=1).
+2026-01-23 14:45:13,894 | INFO | Done. Processed 0 row(s).
